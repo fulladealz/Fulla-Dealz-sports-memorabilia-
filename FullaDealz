@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Love Athletics | Premium Sports Apparel & Memorabilia</title>
+    <style>
+        /* Global Styles & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        body {
+            background-color: #121212;
+            color: #f5f5f5;
+        }
+
+        /* Color Tokens */
+        :root {
+            --reggae-red: #dc2626;
+            --reggae-gold: #eab308;
+            --reggae-green: #15803d;
+            --dark-bg: #1a1a1a;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #000;
+            border-bottom: 3px solid var(--reggae-gold);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .logo span.usa { color: #fff; }
+        .logo span.rhythm { color: var(--reggae-green); }
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover {
+            color: var(--reggae-gold);
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 1rem;
+            border-bottom: 4px solid var(--reggae-green);
+        }
+        .hero-content h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #ddd;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-btn {
+            background: linear-gradient(90deg, var(--reggae-red), var(--reggae-gold), var(--reggae-green));
+            color: #fff;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            transition: transform 0.2s;
+        }
+        .cta-btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* Content Sections */
+        .section-container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+        }
+        .section-title {
+            font-size: 2rem;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            border-left: 5px solid var(--reggae-gold);
+            padding-left: 0.75rem;
+        }
+
+        /* Collection Grid */
+        .grid-collections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .collection-card {
+            background-color: var(--dark-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            height: 250px;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+            text-decoration: none;
+            border: 1px solid #2d2d2d;
+            transition: border-color 0.3s;
+        }
+        .collection-card:hover {
+            border-color: var(--reggae-gold);
+        }
+        .collection-card h3 {
+            color: #fff;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            z-index: 2;
+        }
+        .collection-card::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            z-index: 1;
+        }
+
+        /* Product Cards */
+        .grid-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+        .product-card {
+            background-color: var(--dark-bg);
+            border: 1px solid #2d2d2d;
+            border-radius: 6px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .product-thumb {
+            background-color: #222;
+            height: 200px;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #555;
+        }
+        .product-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+        .price {
+            color: var(--reggae-gold);
+            font-weight: 700;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+            border-top: 1px solid #222;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <span class="usa">USA</span><span class="rhythm">RHYTHM</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#apparel">Apparel</a>
+                <a href="#memorabilia">Memorabilia</a>
+                <a href="#vault">The Vault</a>
+                <a href="#about">Our Roots</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Where Team Pride Meets Reggae Soul</h1>
+            <p>Premium curated streetwear, rare vintage jerseys, and authentic sports memorabilia infused with the golden era of roots culture.</p>
+            <a href="#shop" class="cta-btn">Explore the Collection</a>
+        </div>
+    </section>
+
+    <!-- Categories / Collections -->
+    <main class="section-container" id="shop">
+        <h2 class="section-title">Shop by Vibe</h2>
+        <div class="grid-collections">
+            <a href="#" class="collection-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=500&q=80') center/cover;">
+                <h3>The USA Capsule</h3>
+            </a>
+            <a href="#" class="collection-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=80') center/cover;">
+                <h3>Reggae Roots Kits</h3>
+            </a>
+            <a href="#" class="collection-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1540747737956-37872e7e529f?auto=format&fit=crop&w=500&q=80') center/cover;">
+                <h3>Signed Memorabilia</h3>
+            </a>
+        </div>
+
+        <!-- Featured Drops -->
+        <h2 class="section-title" style="margin-top: 4rem;">Fresh Drops</h2>
+        <div class="grid-products">
+            <div class="product-card">
+                <div class="product-thumb" style="border-bottom: 4px solid var(--reggae-red)">Jersey Preview</div>
+                <h4>'92 Retro USA Heritage Kit</h4>
+                <p class="price">$85.00</p>
+            </div>
+            <div class="product-card">
+                <div class="product-thumb" style="border-bottom: 4px solid var(--reggae-gold)">Cap Preview</div>
+                <h4>Roots & Rings Snapback</h4>
+                <p class="price">$32.00</p>
+            </div>
+            <div class="product-card">
+                <div class="product-thumb" style="border-bottom: 4px solid var(--reggae-green)">Collectible Preview</div>
+                <h4>Autographed Track & Field Baton</h4>
+                <p class="price">$150.00</p>
+            </div>
+            <div class="product-card">
+                <div class="product-thumb" style="border-bottom: 4px solid var(--reggae-gold)">Hoodie Preview</div>
+                <h4>One Love Warm-up Hoodie</h4>
+                <p class="price">$75.00</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 USA Rhythm Sports & Memorabilia Co. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
